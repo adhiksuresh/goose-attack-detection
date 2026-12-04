@@ -1,0 +1,4 @@
+detector,false_alarms_per_hour,pct_messages_flagged,pct_real_faults_flagged
+counters,0.0,0.0,0.0
+context,0.0,0.0,0.0
+iforest,58.8,1.02,96.0

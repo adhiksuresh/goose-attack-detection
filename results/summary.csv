@@ -1,0 +1,10 @@
+attack,detector,pct_caught_on_first_forged_message,pct_caught_within_1s
+replay,counters,100.0,100.0
+replay,context,100.0,100.0
+replay,iforest,0.0,0.0
+st_jump,counters,100.0,100.0
+st_jump,context,100.0,100.0
+st_jump,iforest,30.0,30.0
+masquerade,counters,0.0,100.0
+masquerade,context,100.0,100.0
+masquerade,iforest,30.0,30.0
